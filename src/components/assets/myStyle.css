@@ -192,3 +192,28 @@ body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opac
     .personal-group-heading{margin-top:40px}
     .previous-work{margin-top:40px}
 }
+
+/* Technical expertise skills grid */
+.skills-section .section-heading{margin-bottom:25px}
+.skills-section>.section-lede{max-width:760px;margin:0 0 32px;font-size:14px;line-height:1.8;color:#a5b1a7}
+.expertise-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;align-items:stretch}
+.expertise-card{min-width:0;padding:19px 20px 20px;background:linear-gradient(145deg,#141d1d,#101717);border:1px solid #ffffff1a;transition:border-color .2s}
+.expertise-card:hover{border-color:#a6c66a60}
+.expertise-card-heading{display:flex;align-items:center;gap:11px;margin-bottom:15px;min-height:34px}
+.expertise-icon{width:30px;height:30px;display:grid;place-items:center;flex:none;color:var(--green);background:#26372d;border:1px solid #c4ed6a20;border-radius:4px;font-size:14px}
+.expertise-card-heading h3{font:600 13px/1.4 var(--display);letter-spacing:-.01em;color:#eef3eb;margin:0}
+.expertise-skills{display:flex;flex-wrap:wrap;gap:7px}
+.expertise-skill{display:inline-flex;align-items:center;min-height:27px;padding:5px 8px;border:1px solid #ffffff21;border-radius:3px;color:#bdc8be;background:#ffffff06;font:9px/1.35 var(--mono);white-space:normal}
+.skills-section .learning-note{margin-top:16px;background:#17211a;border-color:#b8e5672c}
+.skills-section .learning-note i{flex:none;color:var(--green)}
+.skills-section .learning-note p{color:#bdcabb}
+.skills-section .learning-note strong{color:#edf4e8}
+@media(max-width:900px){.expertise-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){
+    .skills-section .section-heading{margin-bottom:22px}
+    .skills-section>.section-lede{margin-bottom:24px;font-size:13px}
+    .expertise-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+    .expertise-card{padding:17px}
+    .expertise-card-heading{margin-bottom:12px}
+    .expertise-skill{font-size:9px}
+}

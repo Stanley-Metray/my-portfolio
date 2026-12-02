@@ -1,18 +1,59 @@
-const skills = [
-    { title: "C# & .NET", category: "APPLICATION ENGINEERING", image: require("./images/C.png"), text: "Building cross-platform mobile applications with .NET MAUI and web applications with ASP.NET Core MVC, Razor Pages, and Web API." },
-    { title: "APIs & integrations", category: "BACKEND", image: require("./images/HTMLCSSJS.jpg"), text: "Designing and consuming REST APIs, integrating SAP OData and third-party services, and connecting application workflows across systems." },
-    { title: "Entity Framework Core & LINQ", category: "DATA ACCESS", image: require("./images/mysql.jpg"), text: "Working with relational data through EF Core and LINQ, with SQL Server and MySQL experience across structured application data." },
-    { title: "JavaScript, React & Redux", category: "FRONTEND", image: require("./images/reactandredux.jpg"), text: "Creating component-based interfaces and managing application state, with foundations in HTML5, CSS3, JavaScript, and DOM interactions." },
-    { title: "Node.js & Express", category: "SERVER SIDE", image: require("./images/nodejsexpressjs.png"), text: "Building server-side applications and APIs with Node.js and Express, including authentication, application logic, and service integration." },
-    { title: "MongoDB & Sequelize", category: "DATABASES", image: require("./images/mongodb.jpg"), text: "Working with document databases and relational data access patterns, including MongoDB, Sequelize, and MySQL." },
-    { title: "Responsive UI & Bootstrap", category: "WEB DESIGN", image: require("./images/Boostrap5.jpg"), text: "Building layouts that adapt across screen sizes with responsive design principles, Bootstrap, semantic HTML, and modern CSS." },
-    { title: "C & C++", category: "PROGRAMMING", image: require("./images/C.png"), text: "Programming foundations in C and C++, with an appreciation for efficient implementation and how software works beneath the application layer." },
-    { title: "Figma & prototyping", category: "DESIGN COLLABORATION", image: require("./images/figma-logo-2.png"), text: "Using Figma to explore wireframes, mockups, and interface ideas as part of a practical design-to-development workflow." },
-    { title: "Firebase & mobile services", category: "INTEGRATIONS", image: require("./images/galx_bs6g_140614.jpg"), text: "Integrating push notifications and third-party capabilities into mobile experiences, alongside offline handling and synchronization." },
-    { title: "Performance & reliability", category: "ENGINEERING PRACTICE", image: require("./images/responsive.jpg"), text: "Addressing data-loading bottlenecks, pagination, large datasets, application stability, and the details that make software reliable in daily use." },
-    { title: "Authentication & security", category: "APPLICATION SECURITY", image: require("./images/DOM.png"), text: "Implementing and integrating authentication flows, authorization, Microsoft SSO, JWT validation, session management, and secure cookies." }
+const categories = [
+    {
+        title: "Programming Languages",
+        icon: "bi-code-slash",
+        skills: ["C", "C++", "C#", "JavaScript", "HTML / HTML5", "CSS / CSS3"]
+    },
+    {
+        title: ".NET & Backend Development",
+        icon: "bi-terminal",
+        skills: [".NET", "ASP.NET Core", "ASP.NET Core MVC", "ASP.NET Core Web API", "Entity Framework Core", "LINQ", "Node.js", "Express.js"]
+    },
+    {
+        title: "Frontend Development",
+        icon: "bi-window",
+        skills: ["React", "Redux", "State Management", "Razor Pages", "Razor Views", "Bootstrap", "Semantic HTML", "DOM", "Responsive Design"]
+    },
+    {
+        title: "Mobile Development",
+        icon: "bi-phone",
+        skills: [".NET MAUI", "Android", "iOS", "XAML"]
+    },
+    {
+        title: "Databases & Data Access",
+        icon: "bi-database",
+        skills: ["SQL", "SQL Server", "MySQL", "MongoDB", "Sequelize"]
+    },
+    {
+        title: "Cloud & DevOps",
+        icon: "bi-cloud",
+        skills: ["AWS", "Microsoft Azure", "Git", "GitHub", "Jenkins", "Nginx", "PM2", "Vercel", "Netlify"]
+    },
+    {
+        title: "APIs & Integrations",
+        icon: "bi-plug",
+        skills: ["REST APIs", "SAP OData", "Firebase", "Firebase Cloud Messaging (FCM)", "Push Notifications", "JWT Authentication", "Microsoft Single Sign-On (SSO)", "Session Management", "Third-party API Integration", "Offline Data Handling & Synchronization", "Authentication & Authorization", "Secure HTTP-only Cookies"]
+    },
+    {
+        title: "Tools & Other Technologies",
+        icon: "bi-tools",
+        skills: ["Visual Studio", "Visual Studio Code", "Postman", "GitHub Copilot", "Figma", "Wireframing & Prototyping", "Model Context Protocol (MCP) — Clients, Servers & Custom Tools", "AI Coding Agents"]
+    },
+    {
+        title: "Engineering Practices",
+        icon: "bi-gear",
+        skills: ["Performance Optimization", "Data Loading Optimization", "Pagination", "Large Dataset Handling", "Troubleshooting", "Application Stability", "Backend Architecture", "System Design", "Cloud Computing"]
+    }
 ];
 
-const Skills = () => <section id="skills" className="section skills-section"><div className="section-heading"><div><p className="eyebrow">TOOLS & PRACTICE</p><h2>Skills I bring to the work</h2></div><span className="section-number">04 / 06</span></div><p className="section-lede">From enterprise application workflows to web foundations, I keep growing a toolkit that helps me solve the whole problem.</p><div className="skill-gallery">{skills.map((skill, index) => <article className="skill-card" key={skill.title} style={{ "--card-index": index }}><div className="skill-image"><img src={skill.image} alt="" /></div><div className="skill-content"><div className="skill-card-top"><span>{skill.category}</span><span>0{index + 1}</span></div><h3>{skill.title}</h3><p>{skill.text}</p></div></article>)}</div><div className="learning-note"><i className="bi bi-stars" /><p><strong>Currently exploring</strong> .NET-based MCP clients, servers, and custom tools, alongside backend architecture, system design, cloud computing, and thoughtful use of AI coding agents.</p></div></section>;
+const Skills = () => <section id="skills" className="section skills-section">
+    <div className="section-heading"><div><p className="eyebrow">TOOLS &amp; PRACTICE</p><h2>Technical Expertise</h2></div><span className="section-number">04 / 06</span></div>
+    <p className="section-lede">Technologies and tools I work with to develop mobile applications, web applications, backend services and integrated business solutions.</p>
+    <div className="expertise-grid">{categories.map(category => <article className="expertise-card" key={category.title}>
+        <div className="expertise-card-heading"><span className="expertise-icon"><i className={`bi ${category.icon}`} /></span><h3>{category.title}</h3></div>
+        <div className="expertise-skills">{category.skills.map(skill => <span className="expertise-skill" key={skill}>{skill}</span>)}</div>
+    </article>)}</div>
+    <div className="learning-note"><i className="bi bi-stars" /><p><strong>Continuing to learn</strong> Backend architecture, system design, cloud computing, and practical use of AI coding agents.</p></div>
+</section>;
 
 export default Skills;
