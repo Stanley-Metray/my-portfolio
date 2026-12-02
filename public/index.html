@@ -5,8 +5,10 @@
   <meta charset="utf-8" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#000000" />
-  <meta name="description" content="Web site created using create-react-app" />
+  <meta name="theme-color" content="#f4f4ed" />
+  <meta name="description" content="Stanley (Standli) Metray is a software engineer specializing in C#, .NET MAUI, ASP.NET Core, enterprise applications, and backend integrations." />
+  <meta property="og:title" content="Stanley Metray — Software Engineer" />
+  <meta property="og:description" content="Building enterprise mobile apps, web platforms, and backend integrations with C# and .NET." />
   <!--
       manifest.json provides metadata used when your web app is installed on a
       user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
@@ -21,33 +23,11 @@
       work correctly both with client-side routing and a non-root public URL.
       Learn how to configure a non-root public URL by running `npm run build`.
     -->
-  <title>Stanley Metray - Web Developer</title>
-  <style>
-    #top-btn {
-      width: 50px;
-      height: 50px;
-      border-radius: 30px;
-      border: 2px solid #22A699;
-      color: #04f0d8;
-      cursor: pointer;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      position: fixed;
-      bottom: 25px;
-      right: 15px;
-      z-index: 200;
-    }
-
-    nav {
-      box-shadow: none;
-    }
-  </style>
+  <title>Stanley Metray — Software Engineer</title>
 </head>
 
 <body>
   <noscript>You need to enable JavaScript to run this app.</noscript>
-  <i title="Move Top" id="top-btn" class="btn btn-dark fs-2 bi bi-arrow-up-short"></i>
   <div id="root"></div>
   <!--
       This HTML file is a template.
@@ -59,22 +39,6 @@
       To begin the development, run `npm start` or `yarn start`.
       To create a production bundle, use `npm run build` or `yarn build`.
     -->
-  <script type="text/javascript" defer>
-    const topBtn = document.querySelector("#top-btn");
-    const nav = document.getElementsByTagName("nav");
-    topBtn.addEventListener("click", () => {
-      window.scroll(0, 0);
-    });
-
-    window.addEventListener("scroll", () => {
-      if (window.scrollY > 400) {
-        topBtn.style.display = "flex";
-      }
-      else {
-        topBtn.style.display = "none";
-      }
-    })
-  </script>
 </body>
 
 </html>

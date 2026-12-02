@@ -1,25 +1,2 @@
-const ContactMe = () => {
-    return <div id="contact-me" className="contact-me py-5">
-        <h2 className="fw-bold mb-5 text-center">Connect to me</h2>
-        <div className="d-flex flex-column flex-md-row justify-content-around align-items-center">
-            <div className="d-flex flex-column align-items-center">
-                <i className="bi bi-envelope-fill text-danger fs-3"></i>
-                <a href="#n/a">stanleymetray@gmail.com</a>
-            </div>
-            <div className="d-flex flex-column align-items-center mt-3 mt-md-0">
-                <i className="bi bi-linkedin text-primary fs-3"></i>
-                <a href="https://rb.gy/e687z">linkedin/Stanley Metray</a>
-            </div>
-            <div className="d-flex flex-column align-items-center mt-3 mt-md-0">
-                <i className="bi bi-github fs-3"></i>
-                <a href="https://github.com/Stanley-Metray">github/Stanley Metray</a>
-            </div>
-            <div className="d-flex flex-column align-items-center mt-4 mt-md-0">
-                <i className="bi bi-telephone-outbound-fill fs-3 text-success"></i>
-                <p className="fs-6 text-primary"><u>+9188067604488</u></p>
-            </div>
-        </div>
-    </div>
-}
-
+const ContactMe = () => <footer id="contact-me" className="contact-footer"><a className="footer-email" href="mailto:stanleymetray@gmail.com">stanleymetray@gmail.com <i className="bi bi-arrow-up-right" /></a><div className="footer-links"><a href="https://rb.gy/e687z" target="_blank" rel="noreferrer">LinkedIn <i className="bi bi-arrow-up-right" /></a><a href="https://github.com/Stanley-Metray" target="_blank" rel="noreferrer">GitHub <i className="bi bi-arrow-up-right" /></a><span>Bengaluru, India</span></div><p>© {new Date().getFullYear()} Stanley Metray · Built with care.</p></footer>;
 export default ContactMe;

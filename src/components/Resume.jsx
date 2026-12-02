@@ -1,12 +1,3 @@
-import resume from "./images/Standli-Metray-Resume.jpg"; 
-import resumePDF from "./files/Standli-Metray-Resume.pdf";
-
-const Resume = () => {
-    return <div id="resume" className="resume py-5 d-flex flex-column gap-3 align-items-center">
-        <h2 className="fw-bold">My Resume</h2>
-        <img src={resume} className="img-fluid rounded" alt="resume.img"></img>
-        <a className="btn btn-primary mt-3" href={resumePDF} download={true}>Download Resume</a>
-    </div>
-}
-
+import resumePDF from "./files/Standli_FlowCV_Resume_2026-12-02-3.pdf";
+const Resume = () => <section id="resume" className="resume-section"><div><p className="eyebrow">WANT THE DETAILS?</p><h2>Let’s make something<br /><span>meaningful.</span></h2></div><a className="button button-light" href={resumePDF} download>Download my resume <i className="bi bi-download" /></a></section>;
 export default Resume;

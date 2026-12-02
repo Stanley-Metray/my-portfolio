@@ -1,50 +1,17 @@
-import c1 from "../certificates/Udemy-Full-Stack.jpg";
-import c2 from "../certificates/FreeCodeCampAlgorithms.png";
+const roles = [
+    { date: "2025 — PRESENT", title: "Software Engineer", company: "Airdit Software Services · Bengaluru", text: "Building and enhancing enterprise applications across mobile and web, with a focus on reliable workflows, integrations, and performance.", tags: ["C#", ".NET MAUI", "ASP.NET Core", "SAP OData"] }
+];
 
-const AboutMe = () => {
-    return <>
-        <div id="about-me" className="about-me">
-            <p>Hello, and thank you for visiting my portfolio! I’m <strong>Stanley Metray</strong>, a passionate and eager web developer. As I begin my journey in the field of web development, I’m excited to share my portfolio, which highlights the skills I’ve developed so far and my commitment to learning and creating meaningful web experiences. Below are the technologies I’m working with:</p>
+const Experience = () => <section id="experience" className="section experience-section">
+    <div className="section-heading"><div><p className="eyebrow">THE WORK SO FAR</p><h2>Experience</h2></div><span className="section-number">01 / 04</span></div>
+    <div className="experience-layout">
+        <div className="experience-intro"><p>I work on software where dependable data, clear workflows, and a smooth experience matter. My recent work spans SAP Plant Maintenance on mobile and secure authentication flows on the web.</p><a className="text-link" href="#projects">See selected work <i className="bi bi-arrow-up-right" /></a></div>
+        <div className="timeline">{roles.map((role) => <article className="timeline-item" key={role.title}><div className="timeline-date">{role.date}</div><div className="timeline-body"><h3>{role.title}</h3><p className="company">{role.company}</p><p>{role.text}</p><div className="tag-row">{role.tags.map(tag => <span className="tag" key={tag}>{tag}</span>)}</div></div></article>)}</div>
+    </div>
+    <div className="work-highlights">
+        <article><span className="highlight-icon"><i className="bi bi-phone" /></span><div><h3>THINKOne & AIPM</h3><p>Contributing to a unified enterprise mobile platform for SAP Plant Maintenance, QCM, and field operations. Delivered workflows for notifications, work orders, operations, components, confirmations, and measuring documents.</p></div></article>
+        <article><span className="highlight-icon"><i className="bi bi-shield-lock" /></span><div><h3>MDOB · Delfers</h3><p>Worked on an ASP.NET Core MVC application, including Microsoft SSO, external authentication, JWT validation, session management, and secure cookies.</p></div></article>
+    </div>
+</section>;
 
-            <h1 className="fs-6 fw-bold">HTML5, CSS3, and JavaScript - Building the Foundation:</h1>
-            <p>Skilled in creating visually appealing and responsive websites using HTML5, CSS3, and JavaScript. I focus on crafting elegant layouts and dynamic features to ensure a smooth user experience across various devices.</p>
-
-            <h1 className="fs-6 fw-bold">React.js - Interactive and Modern Frontend:</h1>
-            <p>With React.js, I build interactive and modern user interfaces by leveraging its component-based structure. I aim to create efficient and reusable UI elements that enhance the user experience and performance of web applications.</p>
-
-            <h1 className="fs-6 fw-bold">Bootstrap - Responsive Design Made Easy:</h1>
-            <p>Using Bootstrap, I design websites with a mobile-first approach. The grid system and pre-designed components help me create visually appealing and user-friendly interfaces, ensuring the website looks great on different devices.</p>
-
-            <h1 className="fs-6 fw-bold">Node.js & Express.js - Powering the Backend:</h1>
-            <p>Working with Node.js and Express.js, I develop scalable and robust backend applications. I focus on ensuring smooth data management and secure communication between the frontend and backend of web applications.</p>
-
-            <h1 className="fs-6 fw-bold">MongoDB - Efficient Database Solutions:</h1>
-            <p>Experienced in MongoDB, I design and implement efficient NoSQL database solutions that help manage application data effectively while maintaining good performance.</p>
-
-            <h1 className="fs-6 fw-bold">MySQL - Structured and Reliable Databases:</h1>
-            <p>Proficient in MySQL, I design relational databases with a focus on data integrity and efficient querying. I apply SQL best practices to manage and organize data effectively in web applications.</p>
-
-            <h1 className="fs-6 fw-bold">Sequelize - ORM for Simplified Data Management:</h1>
-            <p>With Sequelize, I simplify database interactions in Node.js applications, using its ORM capabilities for MySQL and other relational databases. This helps streamline data management and improve the efficiency of database operations.</p>
-
-
-            <p>I am always eager to learn and take on new challenges to improve my skills. My portfolio includes projects where I’ve applied these technologies to solve real-world problems and deliver practical solutions.</p>
-            <p>As a fresher, I’m excited about the opportunity to collaborate, grow, and contribute to innovative projects. Feel free to reach out to me via email if you're interested in working together or have any questions. Thank you for visiting, and I invite you to explore my projects further.</p>
-            <div className="certificates">
-                <h2 className="fw-bold text-white my-5">Certificates</h2>
-                <div className="row">
-                    <div className="col-md-6">
-                        <img src={c1} alt="Udemy" />
-                        <button onClick={() => { window.location = "https://www.udemy.com/certificate/UC-5e28cd3c-8aa4-4c04-b544-5da0868a0ea1" }} ><span>Show credential</span><i></i></button>
-                    </div>
-                    <div className="col-md-6 mt-3 mt-md-0">
-                        <img src={c2} alt="FreeCodeCamp" />
-                        <button onClick={() => { window.location = "https://www.freecodecamp.org/certification/Stanley-Metray/javascript-algorithms-and-data-structures" }}><span>Show credential</span><i></i></button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </>
-}
-
-export default AboutMe;
+export default Experience;
