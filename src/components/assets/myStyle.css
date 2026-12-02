@@ -131,3 +131,64 @@ body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opac
     .work-highlights{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:30px}
     .work-highlights article{padding:16px}
 }
+
+/* Projects section refinement */
+.projects-section .section-heading{margin-bottom:28px}
+.projects-section>.section-lede{max-width:680px;margin:0 0 46px;font-size:14px;line-height:1.8}
+.project-group-heading{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:15px;margin-bottom:17px;border-bottom:1px solid #ffffff24}
+.project-group-heading .eyebrow{margin:0 0 7px;color:#a9ba9d}
+.project-group-heading h3{font:600 21px var(--display);letter-spacing:-.025em;color:#f1f5ee;margin:0}
+.project-group-heading>span{font:9px var(--mono);letter-spacing:.7px;color:#95a297}
+.work-project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.work-project-card{min-width:0;padding:23px;background:linear-gradient(145deg,#172121,#101718);border:1px solid #ffffff1c;display:flex;flex-direction:column;transition:transform .2s,border-color .2s,box-shadow .2s}
+.work-project-card:hover{transform:translateY(-3px);border-color:#b8dc7750;box-shadow:0 18px 40px #0004}
+.work-project-topline{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:19px}
+.project-category{font:9px var(--mono);letter-spacing:.45px;color:#adc09e}
+.project-number{font:10px var(--mono);color:#77877c}
+.work-project-title{font:700 21px/1.3 var(--display);letter-spacing:-.035em;color:#f2f5ef;margin:0 0 9px}
+.work-project-description{font-size:12px;line-height:1.75;color:#bec8bf;margin:0 0 15px;max-width:680px}
+.work-project-contributions{margin:0 0 16px}
+.work-project-contributions h4{font:600 10px var(--mono);letter-spacing:.6px;text-transform:uppercase;color:#9aa99c;margin:0 0 8px}
+.work-project-contributions ul{list-style:none;margin:0;padding:0;color:#aab6ac;font-size:11px;line-height:1.7}
+.work-project-contributions li{position:relative;padding-left:14px;margin:4px 0}
+.work-project-contributions li::before{content:"";position:absolute;left:0;top:.7em;width:5px;height:5px;background:#a6c66a;border-radius:50%}
+.project-technology-list{margin:0 0 16px;gap:6px}
+.project-technology-list .tag{font-size:9px;padding:6px 8px}
+.project-note{display:flex;gap:8px;align-items:flex-start;background:#19231c;border-left:2px solid #9cbe5b;padding:10px 12px;margin:0 0 15px;color:#bac7b8;font-size:10px;line-height:1.65}
+.project-note i{color:var(--green);margin-top:1px;flex:none}
+.project-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:4px}
+.project-actions a{display:inline-flex;align-items:center;gap:9px;padding:10px 12px;border:1px solid #ffffff2b;color:#e8efe5;text-decoration:none;font:10px var(--mono);transition:background .2s,border-color .2s,color .2s}
+.project-actions a:hover{background:#c4ed6a;color:#152016;border-color:#c4ed6a}
+.project-actions a i{color:var(--green)}
+.project-actions a:hover i{color:#152016}
+.featured-work-project{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);grid-template-areas:"top top" "title contributions" "description contributions" "technology contributions" "actions contributions";column-gap:clamp(24px,4vw,58px);align-content:start;padding:27px}
+.featured-work-project .work-project-topline{grid-area:top}
+.featured-work-project .work-project-title{grid-area:title}
+.featured-work-project .work-project-description{grid-area:description}
+.featured-work-project .work-project-contributions{grid-area:contributions;margin:0;padding-left:clamp(18px,2vw,30px);border-left:1px solid #ffffff20}
+.featured-work-project .project-technology-list{grid-area:technology;align-self:start}
+.featured-work-project .project-actions{grid-area:actions;align-self:end;margin-top:8px}
+.personal-group-heading{margin-top:56px}
+.personal-project-card{background:linear-gradient(145deg,#131c1c,#0e1515);border-color:#ffffff15}
+.personal-project-card .project-category{color:#a5b3a7}
+.personal-project-card .work-project-description{color:#aeb9b0}
+.personal-project-card .work-project-contributions ul{color:#a3afa5}
+.previous-work{margin-top:52px}
+@media(max-width:900px){
+    .work-project-grid{grid-template-columns:minmax(0,1fr)}
+    .featured-work-project{grid-column:auto}
+    .previous-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:650px){
+    .projects-section>.section-lede{margin-bottom:34px}
+    .project-group-heading{align-items:flex-start;gap:12px}
+    .project-group-heading h3{font-size:19px}
+    .project-group-heading>span{padding-top:3px;font-size:8px;text-align:right}
+    .work-project-grid{grid-template-columns:minmax(0,1fr);gap:11px}
+    .work-project-card{padding:18px}
+    .featured-work-project{grid-template-columns:minmax(0,1fr);grid-template-areas:"top" "title" "description" "contributions" "technology" "actions";gap:0}
+    .featured-work-project .work-project-contributions{padding-left:0;padding-top:15px;border-left:0;border-top:1px solid #ffffff20}
+    .previous-grid{grid-template-columns:minmax(0,1fr)}
+    .personal-group-heading{margin-top:40px}
+    .previous-work{margin-top:40px}
+}
