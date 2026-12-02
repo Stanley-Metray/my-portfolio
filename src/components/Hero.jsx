@@ -3,19 +3,22 @@ import img from "./files/myPic.png";
 const Hero = () => <header className="hero" id="home">
     <div className="hero-copy">
         <p className="eyebrow"><span className="status-dot" /> SOFTWARE ENGINEER · BENGALURU, INDIA</p>
-        <h1>Building software<br /><span>that works in the real world.</span></h1>
-        <p className="hero-intro">I’m Stanley (Standli) Metray — a C# and .NET engineer working across enterprise mobile apps, web platforms, and backend integrations.</p>
+        <h1>I build mobile and web applications with <span>.NET.</span></h1>
+        <h2 className="hero-subheading">From business workflows to working software.</h2>
+        <div className="hero-intro">
+            <p>I'm Stanley (Standli) Metray, a Software Engineer working primarily with C# and .NET. My experience includes developing enterprise mobile applications with .NET MAUI, working on ASP.NET Core web applications, and integrating APIs with business systems.</p>
+            <p>I also work with JavaScript, React, Node.js and databases, and continue to build my backend development skills through practical projects.</p>
+        </div>
         <div className="hero-actions">
-            <a className="button button-primary" href="#experience">Explore my work <i className="bi bi-arrow-down-right" /></a>
+            <a className="button button-primary" href="#projects">Explore my work <i className="bi bi-arrow-down-right" /></a>
             <a className="button button-quiet" href="mailto:stanleymetray@gmail.com">Get in touch <i className="bi bi-arrow-up-right" /></a>
         </div>
-        <div className="hero-stack"><span>C#</span><span>.NET MAUI</span><span>ASP.NET Core</span><span>React</span></div>
+        <div className="hero-stack" aria-label="Technologies"><span>C#</span><span>.NET MAUI</span><span>ASP.NET Core</span><span>React</span><span>Node.js</span><span>SQL</span></div>
     </div>
     <div className="hero-visual">
         <div className="hero-orbit orbit-one" /><div className="hero-orbit orbit-two" />
         <img src={img} alt="Stanley Metray" />
-        <div className="hero-note"><span className="note-mark">✳</span><span>Turning complex<br />workflows into<br /><strong>useful software.</strong></span></div>
-        <div className="hero-index">01 <span>—</span> ENGINEERING</div>
+        <div className="hero-note"><span className="note-mark">✳</span><span>Enterprise mobile<br />Web applications<br /><strong>API integrations</strong></span></div>
     </div>
 </header>;
 
