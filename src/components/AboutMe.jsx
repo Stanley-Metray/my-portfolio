@@ -1,17 +1,19 @@
-const roles = [
-    { date: "2025 — PRESENT", title: "Software Engineer", company: "Airdit Software Services · Bengaluru", text: "Building and enhancing enterprise applications across mobile and web, with a focus on reliable workflows, integrations, and performance.", tags: ["C#", ".NET MAUI", "ASP.NET Core", "SAP OData"] }
+import c1 from "../certificates/Udemy-Full-Stack.jpg";
+import c2 from "../certificates/FreeCodeCampAlgorithms.png";
+
+const certificates = [
+    { title: "Full Stack Web Development", image: c1, issuer: "Udemy", link: "https://www.udemy.com/certificate/UC-5e28cd3c-8aa4-4c04-b544-5da0868a0ea1" },
+    { title: "JavaScript Algorithms and Data Structures", image: c2, issuer: "freeCodeCamp", link: "https://www.freecodecamp.org/certification/Stanley-Metray/javascript-algorithms-and-data-structures" }
 ];
 
-const Experience = () => <section id="experience" className="section experience-section">
-    <div className="section-heading"><div><p className="eyebrow">THE WORK SO FAR</p><h2>Experience</h2></div><span className="section-number">01 / 04</span></div>
+const AboutMe = () => <section id="experience" className="section experience-section">
+    <div className="section-heading"><div><p className="eyebrow">THE WORK SO FAR</p><h2>Experience & background</h2></div><span className="section-number">01 / 06</span></div>
     <div className="experience-layout">
-        <div className="experience-intro"><p>I work on software where dependable data, clear workflows, and a smooth experience matter. My recent work spans SAP Plant Maintenance on mobile and secure authentication flows on the web.</p><a className="text-link" href="#projects">See selected work <i className="bi bi-arrow-up-right" /></a></div>
-        <div className="timeline">{roles.map((role) => <article className="timeline-item" key={role.title}><div className="timeline-date">{role.date}</div><div className="timeline-body"><h3>{role.title}</h3><p className="company">{role.company}</p><p>{role.text}</p><div className="tag-row">{role.tags.map(tag => <span className="tag" key={tag}>{tag}</span>)}</div></div></article>)}</div>
+        <div className="experience-intro"><p>I’m Stanley (Standli) Metray, a software engineer at Airdit Software Services in Bengaluru. I build enterprise mobile and web applications with C# and .NET, connecting business workflows to reliable, useful software.</p><p>My work spans cross-platform mobile development, secure web authentication, API integrations, offline-first workflows, and performance improvements.</p><a className="text-link" href="#projects">Explore selected work <i className="bi bi-arrow-up-right" /></a></div>
+        <div className="timeline"><article className="timeline-item"><div className="timeline-date">FEB 2025 — PRESENT</div><div className="timeline-body"><h3>Software Engineer</h3><p className="company">Airdit Software Services · Bengaluru, India</p><ul className="experience-list"><li>Contribute to enterprise mobile products THINKOne and AIPM, built with C# and .NET MAUI for SAP Plant Maintenance workflows.</li><li>Help consolidate Plant Maintenance, QCM, and Spot Billing applications into the unified THINKOne platform.</li><li>Integrate SAP OData services, Firebase push notifications, offline data sync, QR and payment flows, analytics, and geofencing.</li><li>Contribute to MDOB (Delfers), an ASP.NET Core MVC application with Microsoft SSO, external authentication APIs, JWT validation, session management, and secure cookies.</li><li>Improve data loading, pagination, large dataset handling, application stability, and Android/iOS release workflows.</li></ul><div className="tag-row">{["C#", ".NET MAUI", "ASP.NET Core", "SAP OData", "Firebase", "SQL"].map(t => <span className="tag" key={t}>{t}</span>)}</div></div></article></div>
     </div>
-    <div className="work-highlights">
-        <article><span className="highlight-icon"><i className="bi bi-phone" /></span><div><h3>THINKOne & AIPM</h3><p>Contributing to a unified enterprise mobile platform for SAP Plant Maintenance, QCM, and field operations. Delivered workflows for notifications, work orders, operations, components, confirmations, and measuring documents.</p></div></article>
-        <article><span className="highlight-icon"><i className="bi bi-shield-lock" /></span><div><h3>MDOB · Delfers</h3><p>Worked on an ASP.NET Core MVC application, including Microsoft SSO, external authentication, JWT validation, session management, and secure cookies.</p></div></article>
-    </div>
+    <div className="work-highlights"><article><span className="highlight-icon"><i className="bi bi-phone" /></span><div><h3>Mobile engineering</h3><p>Enterprise workflows, offline handling and sync, push notifications, QR/payment functionality, analytics, and field use cases.</p></div></article><article><span className="highlight-icon"><i className="bi bi-shield-lock" /></span><div><h3>Web & identity</h3><p>Authentication journeys across Microsoft SSO, external APIs, JWT validation, sessions, and secure cookie handling.</p></div></article></div>
+    <div className="certificates" id="certificates"><div className="certificate-heading"><div><p className="eyebrow">LEARNING MILESTONES</p><h3>Certificates</h3></div><span className="section-number">02 / 06</span></div><div className="certificate-grid">{certificates.map(cert => <article className="certificate-card" key={cert.issuer}><a href={cert.link} target="_blank" rel="noreferrer" className="certificate-image"><img src={cert.image} alt={`${cert.title} certificate`} /></a><div className="certificate-info"><div><p>{cert.issuer}</p><h4>{cert.title}</h4></div><a className="certificate-link" href={cert.link} target="_blank" rel="noreferrer" aria-label={`View ${cert.title} credential`}><i className="bi bi-arrow-up-right" /></a></div></article>)}</div></div>
 </section>;
 
-export default Experience;
+export default AboutMe;
