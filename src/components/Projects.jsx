@@ -40,32 +40,32 @@ const professionalProjects = [
     }
 ];
 
-const personalProjects = [
-    {
-        title: "Plant Maintenance Management System",
-        category: "Personal Project · Full Stack Development",
-        description: "An independent project to develop a plant maintenance backend and cross-platform mobile application.",
-        contributions: [
-            "Developing modules for plants, equipment, functional locations, work centers, materials, components and maintenance orders.",
-            "Implementing backend APIs using ASP.NET Core Web API.",
-            "Working with EF Core relationships, migrations and sequential number generation.",
-            "Developing a .NET MAUI mobile application."
-        ],
-        technologies: ["C#", "ASP.NET Core Web API", ".NET MAUI", "Entity Framework Core", "SQL"]
-    },
-    {
-        title: ".NET MCP Client & Server",
-        category: "Personal Project · AI Integration",
-        description: "A practical .NET implementation exploring communication between AI applications and external tools using the Model Context Protocol.",
-        contributions: [
-            "Built a .NET MCP server and client.",
-            "Registered custom tools for echo, current date, equipment retrieval and price calculation.",
-            "Practiced tool registration and client-server communication."
-        ],
-        technologies: ["C#", ".NET", "Model Context Protocol (MCP)"],
-        note: "Learning and personal project."
-    }
-];
+// const personalProjects = [
+//     {
+//         title: "Plant Maintenance Management System",
+//         category: "Personal Project · Full Stack Development",
+//         description: "An independent project to develop a plant maintenance backend and cross-platform mobile application.",
+//         contributions: [
+//             "Developing modules for plants, equipment, functional locations, work centers, materials, components and maintenance orders.",
+//             "Implementing backend APIs using ASP.NET Core Web API.",
+//             "Working with EF Core relationships, migrations and sequential number generation.",
+//             "Developing a .NET MAUI mobile application."
+//         ],
+//         technologies: ["C#", "ASP.NET Core Web API", ".NET MAUI", "Entity Framework Core", "SQL"]
+//     },
+//     {
+//         title: ".NET MCP Client & Server",
+//         category: "Personal Project · AI Integration",
+//         description: "A practical .NET implementation exploring communication between AI applications and external tools using the Model Context Protocol.",
+//         contributions: [
+//             "Built a .NET MCP server and client.",
+//             "Registered custom tools for echo, current date, equipment retrieval and price calculation.",
+//             "Practiced tool registration and client-server communication."
+//         ],
+//         technologies: ["C#", ".NET", "Model Context Protocol (MCP)"],
+//         note: "Learning and personal project."
+//     }
+// ];
 
 const earlierProjects = [
     { category: "BACKEND · NODE.JS", title: "E-Tracker", text: "Full-stack expense tracking with secure bcrypt and JWT authentication, password recovery, separate premium and standard experiences, Razorpay upgrades, and downloadable reports for expenses, credits, and savings.", tech: "Node.js · Express · MongoDB · Bootstrap", live: "https://etracker-nb7t.onrender.com/", repo: "https://github.com/Stanley-Metray/expense-tracker" },
