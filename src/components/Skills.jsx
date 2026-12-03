@@ -2,7 +2,7 @@ const categories = [
     {
         title: "Programming Languages",
         icon: "bi-code-slash",
-        skills: ["C", "C++", "C#", "JavaScript", "HTML / HTML5", "CSS / CSS3"]
+        skills: ["C", "C++", "C#", "JavaScript", "HTML5", "CSS3"]
     },
     {
         title: ".NET & Backend Development",
@@ -12,37 +12,32 @@ const categories = [
     {
         title: "Frontend Development",
         icon: "bi-window",
-        skills: ["React", "Redux", "State Management", "Razor Pages", "Razor Views", "Bootstrap", "Semantic HTML", "DOM", "Responsive Design"]
+        skills: ["React", "Redux", "Razor Pages", "Razor Views", "Bootstrap", "Semantic HTML", "DOM", "Responsive Design"]
     },
     {
         title: "Mobile Development",
         icon: "bi-phone",
-        skills: [".NET MAUI", "Android", "iOS", "XAML"]
+        skills: [".NET MAUI", "Android", "iOS", "MVVM"]
     },
     {
         title: "Databases & Data Access",
         icon: "bi-database",
-        skills: ["SQL", "SQL Server", "MySQL", "MongoDB", "Sequelize"]
-    },
-    {
-        title: "Cloud & DevOps",
-        icon: "bi-cloud",
-        skills: ["AWS", "Microsoft Azure", "Git", "GitHub", "Jenkins", "Nginx", "PM2", "Vercel", "Netlify"]
+        skills: ["SQL Server", "MySQL", "MongoDB", "Sequelize"]
     },
     {
         title: "APIs & Integrations",
         icon: "bi-plug",
-        skills: ["REST APIs", "SAP OData", "Firebase", "Firebase Cloud Messaging (FCM)", "Push Notifications", "JWT Authentication", "Microsoft Single Sign-On (SSO)", "Session Management", "Third-party API Integration", "Offline Data Handling & Synchronization", "Authentication & Authorization", "Secure HTTP-only Cookies"]
+        skills: ["REST APIs", "SAP OData", "Push Notifications", "JWT Authentication", "Microsoft Single Sign-On (SSO)", "Session Management", "Third-party API Integration", "Offline Data Handling & Synchronization", "Authentication & Authorization"]
     },
     {
         title: "Tools & Other Technologies",
         icon: "bi-tools",
-        skills: ["Visual Studio", "Visual Studio Code", "Postman", "GitHub Copilot", "Figma", "Wireframing & Prototyping", "Model Context Protocol (MCP) — Clients, Servers & Custom Tools", "AI Coding Agents"]
+        skills: ["Visual Studio", "Visual Studio Code", "Postman", "GitHub Copilot", "Figma", "Model Context Protocol (MCP) — Clients, Servers & Custom Tools", "AI Coding Agents"]
     },
     {
         title: "Engineering Practices",
         icon: "bi-gear",
-        skills: ["Performance Optimization", "Data Loading Optimization", "Pagination", "Large Dataset Handling", "Troubleshooting", "Application Stability", "Backend Architecture", "System Design", "Cloud Computing"]
+        skills: ["Performance Optimization", "Data Loading Optimization", "Large Dataset Handling", "Troubleshooting", "Application Stability", "Backend Architecture", "System Design"]
     }
 ];
 
