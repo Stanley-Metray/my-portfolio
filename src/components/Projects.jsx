@@ -97,9 +97,9 @@ const Projects = () => <section id="projects" className="section projects-sectio
 
     <div className="project-group-heading"><div><p className="eyebrow">PROFESSIONAL EXPERIENCE</p><h3>Enterprise applications</h3></div><span>03 PROJECTS</span></div>
     <div className="work-project-grid professional-project-grid">{professionalProjects.map((project, index) => <ProjectCard project={{ ...project, number: `0${index + 1}` }} featured={index === 0} key={project.title} />)}</div>
-
+{/* 
     <div className="project-group-heading personal-group-heading"><div><p className="eyebrow">INDEPENDENT WORK</p><h3>Personal projects</h3></div><span>LEARNING & BUILDING</span></div>
-    <div className="work-project-grid personal-project-grid">{personalProjects.map((project, index) => <ProjectCard project={{ ...project, number: `0${index + 1}` }} personal key={project.title} />)}</div>
+    <div className="work-project-grid personal-project-grid">{personalProjects.map((project, index) => <ProjectCard project={{ ...project, number: `0${index + 1}` }} personal key={project.title} />)}</div> */}
 
     <details className="previous-work" open><summary>Earlier web projects <i className="bi bi-plus-lg" /></summary><div className="previous-grid">{earlierProjects.map(item => <article className="previous-card" key={item.title}><p className="eyebrow">{item.category}</p><h3>{item.title}</h3><p>{item.text}</p><span className="project-tech">{item.tech}</span><div className="previous-links"><a href={item.live} target="_blank" rel="noreferrer">Live site <i className="bi bi-arrow-up-right" /></a><a href={item.repo} target="_blank" rel="noreferrer">GitHub <i className="bi bi-github" /></a></div></article>)}</div></details>
     <p className="project-footnote">Enterprise work describes my contributions; company and client source code is not public. Public project links may take a little time to wake on free hosting.</p>
