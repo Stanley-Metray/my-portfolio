@@ -126,7 +126,7 @@ const ContactMe = () => (
                 </a>
 
                 <a
-                    href="https://rb.gy/e687z"
+                    href="https://www.linkedin.com/in/stanley-metray/"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="Visit my LinkedIn profile"
