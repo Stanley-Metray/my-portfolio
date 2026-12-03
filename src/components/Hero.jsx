@@ -6,8 +6,8 @@ const Hero = () => <header className="hero" id="home">
         <h1>I build mobile and web applications with <span>.NET.</span></h1>
         <h2 className="hero-subheading">From business workflows to working software.</h2>
         <div className="hero-intro">
-            <p>I'm Stanley (Standli) Metray, a Software Engineer working primarily with C# and .NET. My experience includes developing enterprise mobile applications with .NET MAUI, working on ASP.NET Core web applications, and integrating APIs with business systems.</p>
-            <p>I also work with JavaScript, React, Node.js and databases, and continue to build my backend development skills through practical projects.</p>
+            <p>I'm Stanley (Standli) Metray, a Software Engineer with 2 years of professional experience, working primarily with C# and .NET. My experience includes developing enterprise mobile applications using .NET MAUI, contributing to ASP.NET Core web applications, and integrating APIs with business systems.</p>
+            <p>I also work with JavaScript, React, Node.js and databases. I have hands-on experience with the Model Context Protocol (MCP), including building .NET MCP clients and servers to connect AI applications with external tools and services.</p>
         </div>
         <div className="hero-actions">
             <a className="button button-primary" href="#projects">Explore my work <i className="bi bi-arrow-down-right" /></a>
