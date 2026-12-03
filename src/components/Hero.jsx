@@ -1,7 +1,38 @@
 
+import { useEffect, useRef } from "react";
 import img from "./files/myPic2.png";
 
-const Hero = () => (
+const Hero = () => {
+    const heroRef = useRef(null);
+
+    useEffect(() => {
+        const hero = heroRef.current;
+        if (!hero || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined;
+
+        let frame = 0;
+        const updateScrollEffect = () => {
+            frame = 0;
+            const scrolled = Math.max(0, -hero.getBoundingClientRect().top);
+            const progress = Math.min(1, scrolled / Math.max(hero.offsetHeight, 1));
+            hero.style.setProperty("--hero-scroll-shift", `${(progress * 16).toFixed(1)}px`);
+            hero.style.setProperty("--hero-copy-opacity", (1 - progress * 0.16).toFixed(2));
+        };
+        const scheduleUpdate = () => {
+            if (!frame) frame = window.requestAnimationFrame(updateScrollEffect);
+        };
+
+        updateScrollEffect();
+        window.addEventListener("scroll", scheduleUpdate, { passive: true });
+        window.addEventListener("resize", scheduleUpdate);
+
+        return () => {
+            window.removeEventListener("scroll", scheduleUpdate);
+            window.removeEventListener("resize", scheduleUpdate);
+            if (frame) window.cancelAnimationFrame(frame);
+        };
+    }, []);
+
+    return (
     <>
         <style>{`
             .hero-socials {
@@ -31,7 +62,7 @@ const Hero = () => (
             }
         `}</style>
 
-        <header className="hero" id="home">
+        <header className="hero" id="home" ref={heroRef}>
             <div className="hero-copy">
                 <p className="eyebrow">
                     <span className="status-dot" /> SOFTWARE ENGINEER · BENGALURU, INDIA
@@ -81,7 +112,7 @@ const Hero = () => (
             <div className="hero-visual">
                 <div className="hero-orbit orbit-one" />
                 <div className="hero-orbit orbit-two" />
-                <img src={img} alt="Stanley Metray" />
+                <img className="hero-portrait" src={img} alt="Stanley Metray" />
 
                 <div className="hero-note">
                     <span className="note-mark">✳</span>
@@ -94,6 +125,7 @@ const Hero = () => (
             </div>
         </header>
     </>
-);
+    );
+};
 
 export default Hero;

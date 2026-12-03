@@ -132,6 +132,30 @@ body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opac
     .work-highlights article{padding:16px}
 }
 
+/* Subtle Hero entrance and scroll response */
+@keyframes hero-content-enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes hero-portrait-enter{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:scale(1)}}
+@keyframes hero-portrait-float{0%,100%{translate:0 0}50%{translate:0 -5px}}
+@keyframes hero-orbit-turn{to{transform:rotate(360deg)}}
+@keyframes hero-accent-breathe{0%,100%{opacity:.56;scale:1}50%{opacity:.68;scale:1.025}}
+.hero-copy{opacity:var(--hero-copy-opacity,1);transition:opacity .12s linear}
+.hero-copy>:nth-child(1){animation:hero-content-enter .55s ease-out .02s both}
+.hero-copy>:nth-child(2){animation:hero-content-enter .6s ease-out .08s both}
+.hero-copy>:nth-child(3){animation:hero-content-enter .6s ease-out .14s both}
+.hero-copy>:nth-child(4){animation:hero-content-enter .6s ease-out .2s both}
+.hero-copy>:nth-child(5){animation:hero-content-enter .6s ease-out .26s both}
+.hero-copy>:nth-child(6){animation:hero-content-enter .6s ease-out .32s both}
+.hero-visual{transform:translate3d(0,var(--hero-scroll-shift,0px),0);will-change:transform}
+.hero-visual img.hero-portrait{animation:hero-portrait-enter .75s ease-out .12s both,hero-portrait-float 7s ease-in-out 1s infinite}
+.hero-visual .orbit-two{transform-origin:center;animation:hero-orbit-turn 80s linear infinite}
+.hero-visual:before{transform-origin:center;animation:hero-accent-breathe 9s ease-in-out infinite}
+.hero-note{animation:hero-content-enter .65s ease-out .3s both}
+@media(prefers-reduced-motion:reduce){
+    .hero-copy{opacity:1!important;transition:none!important}
+    .hero-copy>*,.hero-visual img.hero-portrait,.hero-visual .orbit-two,.hero-visual:before,.hero-note{animation:none!important}
+    .hero-visual{transform:none!important;will-change:auto}
+}
+
 /* Full-width employment card and responsibility grid */
 .experience-employment-card{width:100%;padding:clamp(20px,3.2vw,36px);background:linear-gradient(145deg,#141d1e,#101717);border:1px solid #ffffff20}
 .experience-employment-header{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;padding-bottom:20px;border-bottom:1px solid #ffffff22}
