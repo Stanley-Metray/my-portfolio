@@ -68,28 +68,6 @@ const Hero = () => (
                     </a>
                 </div>
 
-                <div className="hero-socials">
-                    <a
-                        href="https://www.linkedin.com/in/stanley-metray-9ab469243/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="Visit my LinkedIn profile"
-                    >
-                        <i className="bi bi-linkedin" /> LinkedIn
-                        <i className="bi bi-arrow-up-right" />
-                    </a>
-
-                    <a
-                        href="https://github.com/Stanley-Metray"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="Visit my GitHub profile"
-                    >
-                        <i className="bi bi-github" /> GitHub
-                        <i className="bi bi-arrow-up-right" />
-                    </a>
-                </div>
-
                 <div className="hero-stack" aria-label="Technologies">
                     <span>C#</span>
                     <span>.NET MAUI</span>
@@ -110,7 +88,7 @@ const Hero = () => (
                     <span>
                         Enterprise mobile<br />
                         Web applications<br />
-                        <strong>API integrations</strong>
+                        <strong>AI & MCP Integration</strong>
                     </span>
                 </div>
             </div>
