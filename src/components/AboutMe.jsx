@@ -28,162 +28,64 @@ const AboutMe = () => (
             <span className="section-number">01 / 06</span>
         </div>
 
-        <div className="experience-layout">
-            <div className="experience-intro">
-                <p>
-                    I work on enterprise mobile and web applications using C# and .NET,
-                    contributing to application development, system integrations,
-                    authentication and performance improvements.
-                </p>
-
-                <a className="text-link" href="#projects">
-                    Explore selected projects
-                    <i className="bi bi-arrow-up-right" />
-                </a>
+        <article className="experience-employment-card">
+            <div className="experience-employment-header">
+                <div className="experience-employer">
+                    <h3>Software Engineer</h3>
+                    <p>AIRDIT Software Services</p>
+                </div>
+                <div className="experience-meta">
+                    <span><i className="bi bi-geo-alt" /> Bengaluru, India</span>
+                    <time dateTime="2025-02"><i className="bi bi-calendar3" /> February 2025 – Present</time>
+                </div>
             </div>
 
-            <div className="timeline">
-                <article className="timeline-item">
+            <p className="experience-summary">
+                Working on enterprise mobile and web applications using C# and .NET, contributing to application development, system integrations, authentication, data management and performance improvements.
+            </p>
 
-                    <time className="timeline-date" dateTime="2025-02">
-                        February 2025 – Present
-                    </time>
-
-                    <div className="timeline-body">
-
-                        <div className="experience-role-heading">
-                            <div>
-                                <h3>Software Engineer</h3>
-                                <p className="company">AIRDIT Software Services</p>
-                            </div>
-
-                            <span className="experience-location">
-                                <i className="bi bi-geo-alt" />
-                                Bengaluru, India
-                            </span>
-                        </div>
-
-                        <p className="experience-description">
-                            Working on enterprise mobile and web applications,
-                            contributing to development, integrations, authentication,
-                            data management and application performance.
-                        </p>
-
-                        <div className="experience-responsibilities">
-
-                            <article>
-                                <h4>Mobile Application Development</h4>
-                                <p>
-                                    Developed and enhanced enterprise mobile application
-                                    features using .NET MAUI and C#, including business
-                                    workflows, navigation and data management.
-                                </p>
-                            </article>
-
-                            <article>
-                                <h4>API &amp; System Integration</h4>
-                                <p>
-                                    Integrated SAP OData services and REST APIs to connect
-                                    applications with enterprise business systems.
-                                </p>
-                            </article>
-
-                            <article>
-                                <h4>Offline Data &amp; Synchronization</h4>
-                                <p>
-                                    Worked on offline data handling, synchronization and
-                                    managing application data across different workflows.
-                                </p>
-                            </article>
-
-                            <article>
-                                <h4>Authentication &amp; Security</h4>
-                                <p>
-                                    Contributed to Microsoft SSO, JWT validation,
-                                    session management and secure cookie handling
-                                    in web applications.
-                                </p>
-                            </article>
-
-                            <article>
-                                <h4>Notifications &amp; Integrations</h4>
-                                <p>
-                                    Implemented Firebase push notification functionality
-                                    and worked with third-party services and integrations.
-                                </p>
-                            </article>
-
-                            <article>
-                                <h4>Performance &amp; Troubleshooting</h4>
-                                <p>
-                                    Worked on pagination, large dataset handling,
-                                    application performance improvements, debugging
-                                    and issue resolution.
-                                </p>
-                            </article>
-
-                            <article>
-                                <h4>Deployment &amp; Release</h4>
-                                <p>
-                                    Contributed to application testing, troubleshooting
-                                    and Android/iOS release activities.
-                                </p>
-                            </article>
-
-                        </div>
-
-                        <a className="text-link experience-project-link" href="#projects">
-                            Explore applications I've worked on
-                            <i className="bi bi-arrow-up-right" />
-                        </a>
-
-                    </div>
+            <div className="experience-responsibilities">
+                <article className="experience-responsibility">
+                    <div className="responsibility-heading"><span className="responsibility-number">01</span><i className="bi bi-phone" aria-hidden="true" /></div>
+                    <h4>Mobile Application Development</h4>
+                    <p>.NET MAUI, C#, business workflows and data management.</p>
+                </article>
+                <article className="experience-responsibility">
+                    <div className="responsibility-heading"><span className="responsibility-number">02</span><i className="bi bi-plug" aria-hidden="true" /></div>
+                    <h4>API &amp; System Integration</h4>
+                    <p>SAP OData services and REST APIs.</p>
+                </article>
+                <article className="experience-responsibility">
+                    <div className="responsibility-heading"><span className="responsibility-number">03</span><i className="bi bi-arrow-repeat" aria-hidden="true" /></div>
+                    <h4>Offline Data &amp; Synchronization</h4>
+                    <p>Offline data handling and synchronization.</p>
+                </article>
+                <article className="experience-responsibility">
+                    <div className="responsibility-heading"><span className="responsibility-number">04</span><i className="bi bi-shield-lock" aria-hidden="true" /></div>
+                    <h4>Authentication &amp; Security</h4>
+                    <p>Microsoft SSO, JWT validation, session management and secure cookies.</p>
+                </article>
+                <article className="experience-responsibility">
+                    <div className="responsibility-heading"><span className="responsibility-number">05</span><i className="bi bi-bell" aria-hidden="true" /></div>
+                    <h4>Notifications &amp; Integrations</h4>
+                    <p>Firebase push notifications and third-party integrations.</p>
+                </article>
+                <article className="experience-responsibility">
+                    <div className="responsibility-heading"><span className="responsibility-number">06</span><i className="bi bi-speedometer2" aria-hidden="true" /></div>
+                    <h4>Performance &amp; Troubleshooting</h4>
+                    <p>Pagination, large datasets, debugging and performance improvements.</p>
+                </article>
+                <article className="experience-responsibility">
+                    <div className="responsibility-heading"><span className="responsibility-number">07</span><i className="bi bi-box-arrow-up-right" aria-hidden="true" /></div>
+                    <h4>Deployment &amp; Release</h4>
+                    <p>Testing, troubleshooting and Android/iOS release activities.</p>
                 </article>
             </div>
-        </div>
+        </article>
 
-        <div className="work-highlights">
-
-            <article>
-                <span className="highlight-icon">
-                    <i className="bi bi-phone" />
-                </span>
-                <div>
-                    <h3>Mobile Development</h3>
-                    <p>
-                        .NET MAUI, enterprise workflows, offline synchronization
-                        and mobile integrations.
-                    </p>
-                </div>
-            </article>
-
-            <article>
-                <span className="highlight-icon">
-                    <i className="bi bi-shield-lock" />
-                </span>
-                <div>
-                    <h3>Web &amp; Authentication</h3>
-                    <p>
-                        ASP.NET Core MVC, Razor Views, Microsoft SSO,
-                        JWT validation and session management.
-                    </p>
-                </div>
-            </article>
-
-            <article>
-                <span className="highlight-icon">
-                    <i className="bi bi-diagram-3" />
-                </span>
-                <div>
-                    <h3>Integration &amp; Performance</h3>
-                    <p>
-                        SAP OData, REST APIs, pagination, data handling,
-                        troubleshooting and application stability.
-                    </p>
-                </div>
-            </article>
-
-        </div>
+        <a className="experience-project-link" href="#projects">
+            Explore applications I've worked on <i className="bi bi-arrow-right" aria-hidden="true" />
+        </a>
 
         <div className="certificates" id="certificates">
 
